@@ -11,39 +11,39 @@
     }
   </style>
   <g>
-    <rect x="0" y="0" width="394" height="10" rx="2" fill="#a5d8ff" />
-    <rect x="397" y="0" width="271" height="10" rx="2" fill="#79b8ff" />
-    <rect x="671" y="0" width="75" height="10" rx="2" fill="#4b82b8" />
-    <rect x="749" y="0" width="36" height="10" rx="2" fill="#34608c" />
-    <rect x="788" y="0" width="26" height="10" rx="2" fill="#7c8ea3" />
-    <rect x="817" y="0" width="25" height="10" rx="2" fill="#526375" />
-    <rect x="845" y="0" width="55" height="10" rx="2" fill="#323d4a" />
+    <rect x="0" y="0" width="387" height="10" rx="2" fill="#a5d8ff" />
+    <rect x="390" y="0" width="282" height="10" rx="2" fill="#79b8ff" />
+    <rect x="675" y="0" width="74" height="10" rx="2" fill="#4b82b8" />
+    <rect x="752" y="0" width="35" height="10" rx="2" fill="#34608c" />
+    <rect x="790" y="0" width="26" height="10" rx="2" fill="#7c8ea3" />
+    <rect x="819" y="0" width="25" height="10" rx="2" fill="#526375" />
+    <rect x="847" y="0" width="53" height="10" rx="2" fill="#323d4a" />
   </g>
   
     <g transform="translate(0.0, 26)">
       <rect x="0" y="3" width="8" height="8" rx="2" fill="#a5d8ff" />
       <text x="16" y="11" class="fg" font-size="12.5" font-weight="500">TypeScript</text>
-      <text x="201.0" y="11" text-anchor="end" class="muted" font-size="12">44.7%</text>
+      <text x="201.0" y="11" text-anchor="end" class="muted" font-size="12">43.9%</text>
     </g>
     <g transform="translate(233.0, 26)">
       <rect x="0" y="3" width="8" height="8" rx="2" fill="#79b8ff" />
       <text x="16" y="11" class="fg" font-size="12.5" font-weight="500">Rust</text>
-      <text x="201.0" y="11" text-anchor="end" class="muted" font-size="12">30.8%</text>
+      <text x="201.0" y="11" text-anchor="end" class="muted" font-size="12">32.0%</text>
     </g>
     <g transform="translate(466.0, 26)">
       <rect x="0" y="3" width="8" height="8" rx="2" fill="#4b82b8" />
       <text x="16" y="11" class="fg" font-size="12.5" font-weight="500">Kotlin</text>
-      <text x="201.0" y="11" text-anchor="end" class="muted" font-size="12">8.6%</text>
+      <text x="201.0" y="11" text-anchor="end" class="muted" font-size="12">8.4%</text>
     </g>
     <g transform="translate(699.0, 26)">
       <rect x="0" y="3" width="8" height="8" rx="2" fill="#34608c" />
       <text x="16" y="11" class="fg" font-size="12.5" font-weight="500">Jupyter</text>
-      <text x="201.0" y="11" text-anchor="end" class="muted" font-size="12">4.1%</text>
+      <text x="201.0" y="11" text-anchor="end" class="muted" font-size="12">4.0%</text>
     </g>
     <g transform="translate(0.0, 52)">
       <rect x="0" y="3" width="8" height="8" rx="2" fill="#7c8ea3" />
       <text x="16" y="11" class="fg" font-size="12.5" font-weight="500">Python</text>
-      <text x="201.0" y="11" text-anchor="end" class="muted" font-size="12">3.0%</text>
+      <text x="201.0" y="11" text-anchor="end" class="muted" font-size="12">2.9%</text>
     </g>
     <g transform="translate(233.0, 52)">
       <rect x="0" y="3" width="8" height="8" rx="2" fill="#526375" />
