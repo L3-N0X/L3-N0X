@@ -12,18 +12,18 @@
   </style>
   <g>
     <rect x="0" y="0" width="374" height="10" rx="2" fill="#a5d8ff" />
-    <rect x="377" y="0" width="303" height="10" rx="2" fill="#79b8ff" />
-    <rect x="683" y="0" width="70" height="10" rx="2" fill="#4b82b8" />
-    <rect x="756" y="0" width="33" height="10" rx="2" fill="#34608c" />
-    <rect x="792" y="0" width="26" height="10" rx="2" fill="#7c8ea3" />
-    <rect x="821" y="0" width="23" height="10" rx="2" fill="#526375" />
-    <rect x="847" y="0" width="53" height="10" rx="2" fill="#323d4a" />
+    <rect x="377" y="0" width="304" height="10" rx="2" fill="#79b8ff" />
+    <rect x="684" y="0" width="70" height="10" rx="2" fill="#4b82b8" />
+    <rect x="757" y="0" width="33" height="10" rx="2" fill="#34608c" />
+    <rect x="793" y="0" width="26" height="10" rx="2" fill="#7c8ea3" />
+    <rect x="822" y="0" width="23" height="10" rx="2" fill="#526375" />
+    <rect x="848" y="0" width="52" height="10" rx="2" fill="#323d4a" />
   </g>
   
     <g transform="translate(0.0, 26)">
       <rect x="0" y="3" width="8" height="8" rx="2" fill="#a5d8ff" />
       <text x="16" y="11" class="fg" font-size="12.5" font-weight="500">TypeScript</text>
-      <text x="201.0" y="11" text-anchor="end" class="muted" font-size="12">42.4%</text>
+      <text x="201.0" y="11" text-anchor="end" class="muted" font-size="12">42.3%</text>
     </g>
     <g transform="translate(233.0, 26)">
       <rect x="0" y="3" width="8" height="8" rx="2" fill="#79b8ff" />
