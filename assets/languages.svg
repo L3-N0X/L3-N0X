@@ -11,19 +11,19 @@
     }
   </style>
   <g>
-    <rect x="0" y="0" width="343" height="10" rx="2" fill="#a5d8ff" />
-    <rect x="346" y="0" width="317" height="10" rx="2" fill="#79b8ff" />
-    <rect x="666" y="0" width="78" height="10" rx="2" fill="#4b82b8" />
-    <rect x="747" y="0" width="25" height="10" rx="2" fill="#34608c" />
-    <rect x="775" y="0" width="25" height="10" rx="2" fill="#7c8ea3" />
-    <rect x="803" y="0" width="22" height="10" rx="2" fill="#526375" />
-    <rect x="828" y="0" width="72" height="10" rx="2" fill="#323d4a" />
+    <rect x="0" y="0" width="344" height="10" rx="2" fill="#a5d8ff" />
+    <rect x="347" y="0" width="317" height="10" rx="2" fill="#79b8ff" />
+    <rect x="667" y="0" width="78" height="10" rx="2" fill="#4b82b8" />
+    <rect x="748" y="0" width="25" height="10" rx="2" fill="#34608c" />
+    <rect x="776" y="0" width="25" height="10" rx="2" fill="#7c8ea3" />
+    <rect x="804" y="0" width="22" height="10" rx="2" fill="#526375" />
+    <rect x="829" y="0" width="71" height="10" rx="2" fill="#323d4a" />
   </g>
   
     <g transform="translate(0.0, 26)">
       <rect x="0" y="3" width="8" height="8" rx="2" fill="#a5d8ff" />
       <text x="16" y="11" class="fg" font-size="12.5" font-weight="500">Rust</text>
-      <text x="201.0" y="11" text-anchor="end" class="muted" font-size="12">38.9%</text>
+      <text x="201.0" y="11" text-anchor="end" class="muted" font-size="12">39.0%</text>
     </g>
     <g transform="translate(233.0, 26)">
       <rect x="0" y="3" width="8" height="8" rx="2" fill="#79b8ff" />
